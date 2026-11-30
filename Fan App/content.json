@@ -59,7 +59,30 @@
     },
     "externalMedia": []
   },
-  "supporters": [],
+  "supporters": [
+    {
+      "id": "supporter-1796045783444-64c55407ab813",
+      "type": "supporter",
+      "name": "Girl With A Grill",
+      "tagline": "",
+      "description": "Restaurant",
+      "thumbnail": "./media/supporter-supporter-1796045783444-64c55407ab813-1796045863828.png",
+      "url": "https://girlwithagrill.github.io/Girl-With-A-Grill/Fan%20App/",
+      "buttonText": "Visit",
+      "enabled": true
+    },
+    {
+      "id": "supporter-1796045850479-dee9cd9193ee28",
+      "type": "supporter",
+      "name": "Leona Emm",
+      "tagline": "",
+      "description": "Make Up And Beauty",
+      "thumbnail": "./media/supporter-supporter-1796045850479-dee9cd9193ee28-1796045873278.png",
+      "url": "https://leona-emm.github.io/LeonaEmm_App/Fan%20App/",
+      "buttonText": "Visit Supporter",
+      "enabled": true
+    }
+  ],
   "community": {
     "enabled": false,
     "provider": "custom",
